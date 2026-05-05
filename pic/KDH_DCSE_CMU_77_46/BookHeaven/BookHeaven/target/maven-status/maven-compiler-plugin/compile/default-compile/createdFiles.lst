@@ -1,0 +1,12 @@
+controller\LoginController.class
+view\LoginScreen.class
+controller\BookController.class
+model\Book.class
+util\InitializeUsers.class
+controller\UserController.class
+util\FileHandler.class
+view\ManagerDashboard.class
+com\mycompany\bookheaven\BookHeaven.class
+view\CashierDashboard.class
+model\User.class
+view\LoginScreen$1.class
